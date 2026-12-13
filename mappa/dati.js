@@ -8,6 +8,7 @@ const USCITE=[
  {t:'Tunisia da sentire',d:'2027-02-07',tipo:'v',stato:'p',u:S+'2026/11/05/tunisia-da-sentire-febbraio-2027/',l:[['Tunisi e Sidi Bou Said',36.8700,10.3410,'Tunisia'],['El Jem',35.2964,10.7069,'Tunisia'],['Douz, Sahara',33.4570,9.0200,'Tunisia']]},
  // 2026
  {t:'Milano: Dalí, Verdi e un aperitivo in centro',d:'2026-12-29',tipo:'g',stato:'p',u:S+'2026/11/05/milano-29-dicembre-2026/',l:[['Milano',45.4636,9.1900,'Italia']]},
+ {t:'Arkè i5sensi · Cremona, chiaroscuro sensoriale',d:'2026-12-12',tipo:'g',stato:'f',u:S+'2026/11/05/arke-i5sensi-cremona-chiaroscuro-sensoriale/',l:[['Cremona',45.1335,10.0227,'Italia']]},
  {t:'Salento: un risveglio assoluto per i cinque sensi',d:'2026-12-05',tipo:'v',stato:'p',u:S+'2026/11/05/salento-ars-nova-dicembre-2026/',l:[['Lecce',40.3529,18.1743,'Italia'],['Otranto',40.1460,18.4910,'Italia'],['Santa Maria di Leuca',39.7970,18.3580,'Italia'],['Gallipoli',40.0550,17.9920,'Italia'],['Ostuni',40.7290,17.5770,'Italia'],['Martina Franca',40.7050,17.3370,'Italia']]},
  {t:'Arkè i5sensi · Fontanellato e il re dei salumi',d:'2026-11-21',tipo:'g',stato:'p',u:S+'2026/11/05/arke-i5sensi-fontanellato/',l:[['Fontanellato',44.8810,10.1750,'Italia']]},
  {t:'Como e Cernobbio: forme, luci ed eleganza',d:'2026-11-08',tipo:'g',stato:'f',u:S+'2026/11/08/como-cernobbio-8-novembre-2026/',l:[['Como',45.8100,9.0852,'Italia'],['Cernobbio',45.8410,9.0740,'Italia']]},
