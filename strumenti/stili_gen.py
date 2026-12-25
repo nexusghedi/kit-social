@@ -60,7 +60,7 @@ NOMI={'P1':'post 1/3','P2':'post 2/3','P3':'post 3/3','WA':'WhatsApp · notizia'
 # ---------------- EVENTI ----------------
 FONT=dict(id='Fontanellato',nome='Fontanellato',kicker='Arkè i5sensi · tappa 4',sub='e il re dei salumi',data='Sabato 21 novembre',d1='SAB',d2='21',d3='NOV',ora='Partenza ore 13:00',
  f1=B('a0d4df1eefef80e5ca463f3a4ea6de1d'),f1alt='La Rocca Sanvitale di Fontanellato',f2=B('e923646167c3460986860dfd3ca6f084'),f2alt='Salumi affettati',
- nexi=B('825bde7ae814c8a4cddb7d03bb8a3c75'),nexi_alt='Nexi con il basco rinascimentale che sbuca e saluta',arke=True,
+ nexi=B('825bde7ae814c8a4cddb7d03bb8a3c75'),nexi_alt='Nexy con il basco rinascimentale che sbuca e saluta',arke=True,
  items=[('VISTA','La Rocca Sanvitale e la Camera Ottica'),('ARTE','La saletta affrescata dal Parmigianino'),('GUSTO','Il Culatello di Zibello, in cantina')],
  info=[('Partenza','ore 13:00, parcheggio di via dei Fontanili'),('Rientro','partenza verso le 19:30'),('Per gli iscritti','compresa nel corso Arkè i5sensi'),('Info','WhatsApp 331 763 4299')],
  manca='alla partenza',prom='Sabato 21 novembre · ritrovo ore 13:00 in via dei Fontanili')
@@ -71,21 +71,21 @@ LAUD=dict(id='Laudato',nome='Laudato sì',kicker='Una serata sui verbi di France
  manca='alla serata',prom='Sabato 28 novembre · ore 20.30 · Teatro Il Gabbiano')
 NAT=dict(id='Natale',nome="Il Natale è nell'aria",kicker='Laboratorio di decorazioni',sub='e nel tuo tocco creativo!',data='4 martedì · dal 17 novembre',d1='MAR',d2='17',d3='NOV',ora='ore 15–17',
  f1=B('5d2e6517d85a19704f321420ad5b41c8'),f1alt='Decorazioni di Natale dipinte a mano',small=[(B('7f5408ebd5676c912d79688ca38bbaa7'),'alberelli glitterati'),(B('e14b6c7fbb503d3f015fe8e640401453'),'angeli di carta'),(B('f4b76e036062c833f2e02d80a26d0f5c'),'fiocchi e ghirlande')],
- nexi=B('25d09ecb86db746cedbcc9f2726110e5'),nexi_alt='Nexi blu con il berretto di Natale che sbuca e saluta',arke=False,
+ nexi=B('25d09ecb86db746cedbcc9f2726110e5'),nexi_alt='Nexy blu con il berretto di Natale che sbuca e saluta',arke=False,
  date=[('17','nov'),('24','nov'),('1','dic'),('15','dic')],
  info=[('Dove','sede Nexus, via Fabio Filzi 10'),('A cura di','Sonia Piccioni'),('Per i soci','gratis, materiali compresi'),('Iscrizioni','WhatsApp 331 763 4299')],
  manca='al primo incontro',prom='Martedì 17 novembre · ore 15–17 · in sede')
 DRES=dict(id='Dresda',nome='Dresda e Praga',kicker='Arkè i5sensi · viaggio',sub='e la Svizzera Sassone',data='29 marzo – 4 aprile 2027',
  f1=B('b0c295e2e0a043f18da4707ac3c8e030'),f1alt='Il Castello di Praga sulla Moldava',f2=B('329fd83f3d222be86da7af502a879c4c'),f2alt="Dresda sull'Elba",f3=B('2630d9b7c20088ebd64835d6186b4e6f'),f3alt='Il Ponte Bastei',
- nexi=B('89bcd4ed90ff6a594b07daa7dda05a80'),nexi_alt='Nexi a pallini con il cappello boemo che sbuca e saluta',arke=True,
+ nexi=B('89bcd4ed90ff6a594b07daa7dda05a80'),nexi_alt='Nexy a pallini con il cappello boemo che sbuca e saluta',arke=True,
  info=[('Quota','2.495 € con 25 partecipanti'),('Viaggio','7 giorni in aereo, tutto incluso'),('Iscrizioni','entro il 15 novembre'),('Modulo','forms.gle/r8hEiu6XuN5mHhUL8')],
  manca='alla chiusura delle iscrizioni',prom='Iscrizioni entro domenica 15 novembre')
 SAL=dict(id='Salento',nome='Salento',kicker='Un risveglio per i cinque sensi',sub='5–10 dicembre 2026',data='5–10 dicembre 2026',
  f1=B('4b569995b71f523bde5d8a0112553669'),f1alt='Facciata barocca in pietra leccese',f2=B('11a1fe8fa55a6ae25c02e14400d9a849'),f2alt='Il rosone della Cattedrale di Otranto',f3=B('4c369724128bdd2e0475bccd87e2e42c'),f3alt='Spiaggia del Salento',
- nexi=B('ab9f69c6eecdfdef52ed204bce88eca2'),nexi_alt='Nexi con il tamburello che sbuca e saluta',arke=False,
+ nexi=B('ab9f69c6eecdfdef52ed204bce88eca2'),nexi_alt='Nexy con il tamburello che sbuca e saluta',arke=False,
  manca='alla partenza',prom='Sabato 5 dicembre · bus da Ghedi per Linate, volo alle 8:55')
 MIL=dict(id='Milano',nome='Milano',kicker='Dalí, Verdi e un aperitivo in centro',data='Martedì 29 dicembre',
- f1=B('b0fab500a93569f4a7e53503a6a31eda'),f1alt="Strada della Milano dell'Ottocento",nexi=B('7a5a43da644788dea1b458387105a7ed'),nexi_alt='Nexi che sbuca e saluta',arke=False,
+ f1=B('b0fab500a93569f4a7e53503a6a31eda'),f1alt="Strada della Milano dell'Ottocento",nexi=B('7a5a43da644788dea1b458387105a7ed'),nexi_alt='Nexy che sbuca e saluta',arke=False,
  manca='alla partenza',prom='Martedì 29 dicembre · partenza da Ghedi alle 7:30')
 
 # ---------------- A · ETICHETTE ----------------
