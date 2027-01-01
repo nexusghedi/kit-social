@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
-<meta name="kit-versione" content="2027-01-01 09:02">
+<meta name="kit-versione" content="2027-01-01 09:05">
 <meta name="theme-color" content="#f4f5f2" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#141513" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -980,7 +980,7 @@ _Hai già fatto la tessera Nexus?_
 Se l'hai già fatta, grazie 💚 e passa parola a un amico!`},
  {id:'storia-promemoria',invio:['2027-01-30'],canale:'storia',label:'Storia + stato WhatsApp · promemoria',inv:'Sabato 30 gennaio',img:'img/storia-tesseramento-promemoria.jpg',fino:'2027-02-28',nota:'Su Instagram aggiungi l\'adesivo «Link» in basso a sinistra, sotto il logo, con il testo FAI LA TESSERA. Il link è qui sotto.',t:`https://form.jotform.com/262681352191053`}]},
 
-{id:'arteocchi',titolo:'L\'arte si tocca con gli occhi · tre mostre',quando:'9 gen · 6 mar · 10 apr',col:'var(--viaggi)',stile:'locandina',stato:[{t:'Iscrizioni aperte fino al 3 gennaio',tipo:'aperte',fino:'2027-01-03'},{t:'Parma: ultimi 3 posti, ultimi 2 giorni',tipo:'ultimi',fino:'2027-01-03'},{t:'Parma: nuovo itinerario con le cupole del Correggio',tipo:'info'},{t:'Iscrizioni chiuse · lista d\'attesa',tipo:'completo',dal:'2027-01-04'}],
+{id:'arteocchi',titolo:'L\'arte si tocca con gli occhi · tre mostre',quando:'9 gen · 6 mar · 10 apr',col:'var(--viaggi)',stile:'locandina',stato:[{t:'Iscrizioni aperte fino al 3 gennaio',tipo:'aperte',fino:'2027-01-03'},{t:'Parma: ultimi 3 posti, ultimi 2 giorni',tipo:'ultimi',fino:'2027-01-03'},{t:'Parma: nuovo itinerario con le cupole del Correggio',tipo:'info'},{t:'Tesori (9 gennaio): iscrizioni chiuse · lista d\'attesa',tipo:'completo',dal:'2027-01-04',fino:'2027-01-09'},{t:'Parma e Uomini nell\'arte: iscrizioni aperte fino a esaurimento posti',tipo:'aperte',dal:'2027-01-04'}],
  url:SITO+'2026/11/05/larte-si-tocca-con-gli-occhi-2027/',
  msgs:[
  {id:'parma-ultimi',invio:['2027-01-01'],canale:'wa',label:'Parma · ultimi 3 posti, ultimi 2 giorni',inv:'Oggi, venerdì 1 gennaio',img:'img/wa-parma-ultimi.jpg',dal:'2027-01-01',fino:'2027-01-03',t:
@@ -1079,12 +1079,30 @@ Iscrizioni e pagamento si chiudono *domenica 3 gennaio*. La prima tappa è già 
 ✍️ https://form.jotform.com/263603372455053
 👉 ${SITO}2026/11/05/larte-si-tocca-con-gli-occhi-2027/`},
  {id:'storia-promemoria',invio:['2027-01-01'],canale:'storia',label:'Storia + stato WhatsApp · mancano 2 giorni',inv:'Venerdì 1 gennaio',img:'img/storia-arte-occhi-promemoria.jpg',dal:'2027-01-01',fino:'2027-01-01',nota:'Su Instagram aggiungi l\'adesivo «Link» in basso, con il testo ISCRIVITI. Il link è qui sotto.',t:`https://form.jotform.com/263603372455053`},
- {id:'conferma',canale:'wa',a:'iscritti',label:'Conferma iscrizione',inv:'A chi si iscrive',img:null,t:
+ {id:'conferma',canale:'wa',a:'iscritti',label:'Conferma iscrizione',inv:'A chi si iscrive',img:null,fino:'2027-01-03',t:
 `*L'ARTE SI TOCCA CON GLI OCCHI*
 _Tre mostre, cinque sensi_
 
 Ciao, abbiamo ricevuto la tua iscrizione, grazie! 👁️
 Per confermarla ti chiediamo di versare la quota *entro domenica 3 gennaio*.
+
+💳 *MODALITÀ DI PAGAMENTO*
+
+🏦 *Bonifico bancario*
+Intestatario: Nexus A.p.s.
+IBAN: IT79G0857554570000000015816
+Causale: _L'arte si tocca – (Nome e Cognome partecipante/i)_
+
+📱 *Satispay*
+Cerca _Nexus A.p.s._ tra i negozi su Satispay per pagare direttamente dall'app.
+
+Grazie per la collaborazione: ci vediamo presto alla mostra!`},
+ {id:'conferma-aperte',canale:'wa',a:'iscritti',label:'Conferma iscrizione · Parma e Uomini nell\'arte',inv:'A chi si iscrive',img:null,dal:'2027-01-04',t:
+`*L'ARTE SI TOCCA CON GLI OCCHI*
+_Tre mostre, cinque sensi_
+
+Ciao, abbiamo ricevuto la tua iscrizione, grazie! 👁️
+Per confermarla ti chiediamo di versare la quota.
 
 💳 *MODALITÀ DI PAGAMENTO*
 
@@ -1477,7 +1495,7 @@ const MAT={
 const IBAN='IT79G0857554570000000015816';
 const INFO={
  torino:[['Percorso','L\'occhio e la meraviglia · primo weekend'],['Organizzazione tecnica','Nord Ovest Viaggi'],['Date','27–28 febbraio 2027 (sabato e domenica)'],['Si sale a','Ghedi, via Leno angolo via Pozze · Ghedi, parcheggio di via dei Fontanili · eventualmente parcheggio del casello di Brescia Centro, vicino alla casina all\'imbocco. Nessun\'altra richiesta'],['Orari','[orari di partenza]'],['Rientro','Domenica 28 in serata'],['Quota','460 € con 25 partecipanti · 480 € con 22 · 495 € con 20 · singola +20 €'],['Acconto','200 € entro domenica 10 gennaio (215 € con la tessera)'],['Saldo','Entro il 31 gennaio, dopo aver comunicato la quota definitiva'],['Iscrizioni','Entro domenica 10 gennaio 2027'],['Modulo','Modulo di iscrizione',{link:'https://form.jotform.com/263631794876069'}],['IBAN',IBAN,{copia:IBAN}],['Causale','Viaggio a Torino – Nome e Cognome',{copia:'Viaggio a Torino – Nome e Cognome'}],['Hotel','Hotel Petit, Torino, 3 stelle in centro'],['Incontro','Martedì 23 febbraio 2027, ore 20:30, in sede, aperto a tutti'],['Agenzia','Nord Ovest Viaggi e Turismo']],
- arteocchi:[['Tesori','Sab 9 gennaio 2027, ritrovo alle 15.30 al Museo di Santa Giulia, Brescia · guida 2 ore'],['Parma','Sab 6 marzo 2027, bus alle 14.00 da via dei Fontanili, cupole del Correggio alle 15.45 (San Giovanni Evangelista e Duomo), mostra alle 17.30, apericena, partenza da Parma alle 20.30 · ultimi 3 posti'],['Uomini nell\'arte','Sab 10 aprile 2027, ritrovo alle 15.20 a Palazzo Martinengo, Brescia · guida 75 minuti'],['Quota','Tre mostre 110 € anziché 120 €'],['Singole','Brescia 22 € · Parma 76 € con bus e apericena'],['Compreso','Biglietto e visita guidata; per Parma anche bus e apericena'],['Posti','24 persone per ogni mostra · pacchetto attivo con minimo 20 partecipanti'],['Iscrizioni','Entro domenica 3 gennaio 2027'],['Modulo','Modulo di iscrizione',{link:'https://form.jotform.com/263603372455053'}],['Pagamento','Entro domenica 3 gennaio 2027, bonifico o Satispay'],['IBAN',IBAN,{copia:IBAN}],['Causale','L\'arte si tocca – Nome e Cognome',{copia:'L\'arte si tocca – Nome e Cognome'}],['Tessera','Serve la tessera Nexus 2027 (15 €)']],
+ arteocchi:[['Tesori','Sab 9 gennaio 2027, ritrovo alle 15.30 al Museo di Santa Giulia, Brescia · guida 2 ore'],['Parma','Sab 6 marzo 2027, bus alle 14.00 da via dei Fontanili, cupole del Correggio alle 15.45 (San Giovanni Evangelista e Duomo), mostra alle 17.30, apericena, partenza da Parma alle 20.30 · ultimi 3 posti'],['Uomini nell\'arte','Sab 10 aprile 2027, ritrovo alle 15.20 a Palazzo Martinengo, Brescia · guida 75 minuti'],['Quota','Tre mostre 110 € anziché 120 €'],['Singole','Brescia 22 € · Parma 76 € con bus e apericena'],['Compreso','Biglietto e visita guidata; per Parma anche bus e apericena'],['Posti','24 persone per ogni mostra · pacchetto attivo con minimo 20 partecipanti'],['Iscrizioni','Tesori entro domenica 3 gennaio 2027; Parma e Uomini nell\'arte restano aperte fino a esaurimento posti'],['Modulo','Modulo di iscrizione',{link:'https://form.jotform.com/263603372455053'}],['Pagamento','Bonifico o Satispay; per Tesori entro domenica 3 gennaio 2027'],['IBAN',IBAN,{copia:IBAN}],['Causale','L\'arte si tocca – Nome e Cognome',{copia:'L\'arte si tocca – Nome e Cognome'}],['Tessera','Serve la tessera Nexus 2027 (15 €)']],
  tesseramento:[['Quota','15 €'],['Validità','Da gennaio a dicembre 2027'],['Online','Modulo di adesione',{link:'https://form.jotform.com/262681352191053'}],['Cosa serve','Carta d\'identità (fronte e retro) e una foto'],['In sede','Da sabato 16 gennaio 2027: martedì 15–17 e sabato 9–11'],['Pagamento','Bonifico, Satispay (negozio Nexus A.p.s.) o in sede'],['IBAN',IBAN,{copia:IBAN}],['Causale','Tessera 2027 – Nome e Cognome',{copia:'Tessera 2027 – Nome e Cognome'}],['Serve per','Viaggi, corsi e tutti gli eventi a pagamento']],
  fontanellato:[['Data','Sabato 21 novembre 2026'],['Partenza','Ore 13:00, parcheggio di via dei Fontanili, Ghedi'],['Rientro','Partenza verso le 19:30, a Ghedi in serata'],['Quota','Compresa nel corso Arkè i5sensi per gli iscritti'],['Singola uscita','[quota da definire] per chi non è iscritto, se ci sono posti']],
  laudato:[['Data','Sabato 28 novembre 2026, ore 20:30'],['Luogo','Teatro Il Gabbiano, Ghedi'],['Ingresso','Libero, fino a esaurimento posti'],['Con','Elisa Mastromatteo e Letizia Pari, a cura di Nexus']],
